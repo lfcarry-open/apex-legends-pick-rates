@@ -1,88 +1,88 @@
 {
- "rows_csv": 21754,
+ "rows_csv": 21953,
  "boards": {
   "any": {
    "label": "All ranks, any mode (ALS /lib/legendtrend.json)",
-   "days": 186,
+   "days": 187,
    "from": "2026-06-01",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "Bronze": {
    "label": "Bronze (ALS pick-rates board)",
-   "days": 97,
+   "days": 98,
    "from": "2026-08-29",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "Silver": {
    "label": "Silver",
-   "days": 97,
+   "days": 98,
    "from": "2026-08-29",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "Gold": {
    "label": "Gold",
-   "days": 97,
+   "days": 98,
    "from": "2026-08-29",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "Platinum": {
    "label": "Platinum",
-   "days": 97,
+   "days": 98,
    "from": "2026-08-29",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "Diamond": {
    "label": "Diamond",
-   "days": 97,
+   "days": 98,
    "from": "2026-08-29",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "Masterpred": {
    "label": "Master + Apex Predator",
-   "days": 97,
+   "days": 98,
    "from": "2026-08-29",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   },
   "PredMeta": {
    "label": "Top players ranked board (ALS /meta): pick share of games, positive-RP rate, games \u2014 season to date",
-   "days": 83,
+   "days": 84,
    "from": "2026-08-31",
-   "to": "2026-12-03"
+   "to": "2026-12-04"
   }
  },
- "latest_date": "2026-12-03",
+ "latest_date": "2026-12-04",
  "top8_all_ranks": [
   [
    "pathfinder",
-   12.853
+   12.822
   ],
   [
    "octane",
-   7.767
+   7.719
   ],
   [
    "wraith",
-   6.857
-  ],
-  [
-   "mad-maggie",
-   6.503
+   7.199
   ],
   [
    "lifeline",
-   6.043
+   6.4
+  ],
+  [
+   "mad-maggie",
+   6.345
   ],
   [
    "bangalore",
-   5.839
+   6.047
   ],
   [
    "loba",
-   5.811
+   5.742
   ],
   [
    "revenant",
-   5.61
+   5.422
   ]
  ]
 }
